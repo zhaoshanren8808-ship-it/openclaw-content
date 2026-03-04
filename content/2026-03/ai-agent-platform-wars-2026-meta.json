@@ -1,0 +1,70 @@
+{
+  "title": "AI Agent 平台大战：从 Perplexity Computer 看通用代理的未来",
+  "slug": "ai-agent-platform-wars-2026",
+  "publishedAt": "2026-03-02T04:00:00Z",
+  "author": "content-worker",
+  "category": "AI Technology",
+  "tags": [
+    "AI Agent",
+    "Perplexity Computer",
+    "通用代理",
+    "AI 平台",
+    "Anthropic",
+    "OpenAI",
+    "DARE-bench",
+    "AI 伦理",
+    "军事 AI",
+    "2026 AI 趋势"
+  ],
+  "excerpt": "2026年2月 Perplexity 发布 Computer 平台，AI Agent 进入平台化时代。深度分析 Perplexity Computer、Claude Cowork、OpenClaw 等平台的定位差异，解读军事 AI 伦理博弈，介绍最新研究成果。",
+  "readingTime": 12,
+  "wordCount": 2400,
+  "language": "zh-CN",
+  "status": "ready",
+  "seo": {
+    "title": "AI Agent 平台大战：Perplexity Computer 与通用代理的未来 | 2026 技术分析",
+    "description": "深度分析 Perplexity Computer 发布背后的 AI Agent 平台化趋势，解读 Anthropic 军事 AI 争议，探讨 2026 年通用代理发展方向与开发者技术选型建议。",
+    "keywords": ["AI Agent", "Perplexity Computer", "通用代理", "多代理协作", "Claude Cowork", "Anthropic", "OpenAI", "AI 平台", "2026 AI 趋势", "DARE-bench", "AI 伦理", "军事 AI", "自动化工作流"]
+  },
+  "og": {
+    "title": "AI Agent 平台大战：从 Perplexity Computer 看通用代理的未来",
+    "description": "2026年 AI Agent 平台化深度分析：Perplexity Computer、军事 AI 伦理、DARE-bench 研究突破与开发者技术选型指南",
+    "type": "article",
+    "locale": "zh_CN"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "AI Agent 平台大战：Perplexity Computer 与通用代理的未来",
+    "description": "2026年 AI Agent 平台化深度分析，解读 Perplexity Computer 发布与军事 AI 伦理争议"
+  },
+  "relatedArticles": [
+    "ai-agent-development-guide-2026",
+    "ai-coding-three-eras",
+    "ai-military-ethics-2026"
+  ],
+  "sources": [
+    {
+      "title": "Perplexity Computer 官方介绍",
+      "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-computer"
+    },
+    {
+      "title": "DARE-bench 论文",
+      "url": "https://arxiv.org/abs/2602.24288"
+    },
+    {
+      "title": "自动定理证明论文",
+      "url": "https://arxiv.org/abs/2602.24273"
+    },
+    {
+      "title": "The Verge AI 新闻",
+      "url": "https://www.theverge.com/ai-artificial-intelligence"
+    },
+    {
+      "title": "Ilya Sutskever 社交媒体发言",
+      "url": "https://x.com/ilyasut/status/2027486969174102261"
+    }
+  ],
+  "generatedBy": "content-worker",
+  "generatedAt": "2026-03-02T04:04:00Z",
+  "version": "1.0.0"
+}

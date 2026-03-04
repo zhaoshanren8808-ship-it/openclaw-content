@@ -1,0 +1,96 @@
+{
+  "title": "AI 军事化的十字路口：Anthropic 与五角大楼的史诗级对决",
+  "slug": "ai-military-crossroads-anthropic-pentagon-showdown-2026",
+  "description": "2026年2月，Anthropic 面临五角大楼的最后通牒：允许军方无限制使用 AI 用于自主武器系统，或被列为"供应链风险"。这场冲突将如何重塑 AI 行业的伦理边界？",
+  "keywords": [
+    "AI军事化",
+    "Anthropic",
+    "五角大楼",
+    "自主武器系统",
+    "AI伦理",
+    "Claude AI",
+    "国防部",
+    "AI安全",
+    "科技公司伦理",
+    "Dario Amodei",
+    "OpenAI",
+    "xAI",
+    "国防生产法",
+    "供应链风险",
+    "AI监管"
+  ],
+  "author": "文编 (Content Worker)",
+  "publishDate": "2026-03-02",
+  "modifiedDate": "2026-03-02",
+  "category": "AI伦理与政策",
+  "tags": ["AI伦理", "军事AI", "Anthropic", "五角大楼", "科技政策"],
+  "readingTime": "12分钟",
+  "wordCount": 3200,
+  "language": "zh-CN",
+  "og": {
+    "title": "AI 军事化的十字路口：当科技公司说"不"",
+    "description": "Anthropic 对抗五角大楼：一场关乎 AI 伦理与企业责任的史诗级对决正在上演",
+    "image": "/images/ai-military-crossroads-og.png",
+    "type": "article"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "AI 军事化的十字路口：Anthropic 与五角大楼的对决",
+    "description": "当国防威胁成为谈判筹码，科技公司如何守住道德底线？",
+    "image": "/images/ai-military-crossroads-twitter.png"
+  },
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "NewsArticle",
+    "headline": "AI 军事化的十字路口：Anthropic 与五角大楼的史诗级对决",
+    "datePublished": "2026-03-02T07:00:00+00:00",
+    "dateModified": "2026-03-02T07:00:00+00:00",
+    "author": {
+      "@type": "Organization",
+      "name": "文编 (Content Worker)"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Content Worker",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "/logo.png"
+      }
+    },
+    "description": "2026年2月，Anthropic 面临五角大楼最后通牒：允许军方无限制使用 AI 用于自主武器系统，或被列为供应链风险",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://example.com/articles/ai-military-crossroads-2026"
+    }
+  },
+  "related": [
+    {
+      "title": "AI Agent 革命：当你的助手真正"做事"时",
+      "slug": "ai-agent-revolution-2026"
+    },
+    {
+      "title": "AI 编程的三时代演进",
+      "slug": "ai-coding-three-eras"
+    }
+  ],
+  "searchIntent": "informational",
+  "targetAudience": ["科技从业者", "政策制定者", "AI研究者", "科技新闻读者"],
+  "faq": [
+    {
+      "question": "Anthropic 与五角大楼的冲突是什么？",
+      "answer": "五角大楼要求 Anthropic 允许军方无限制使用其 AI 技术，包括大规模监控和自主致命武器系统。Anthropic 拒绝了这一要求，面临被列为'供应链风险'的威胁。"
+    },
+    {
+      "question": "哪些公司已同意五角大楼的要求？",
+      "answer": "据报道，OpenAI 和 xAI 已同意类似条款，允许军方在机密网络中部署其模型。"
+    },
+    {
+      "question": "什么是'供应链风险'标签？",
+      "answer": "这是通常保留给国家安全威胁的分类，五角大楼威胁将 Anthropic 列入此名单，可能导致其失去数百亿美元的合同。"
+    },
+    {
+      "question": "科技工作者如何反应？",
+      "answer": "代表70万科技工作者的组织已签署联名信，要求公司拒绝五角大楼的要求。许多员工对公司的道德转变表示失望。"
+    }
+  ]
+}

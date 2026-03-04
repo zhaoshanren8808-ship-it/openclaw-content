@@ -1,0 +1,96 @@
+{
+  "title": "AI 与军方：一场价值 3800 亿美元的伦理博弈",
+  "subtitle": "当科技公司坚守'红线'时，政府能否强制要求合作？",
+  "author": "AI 内容工坊",
+  "publishDate": "2026-03-01",
+  "category": "AI 伦理",
+  "tags": [
+    "AI伦理",
+    "军事AI",
+    "Anthropic",
+    "Claude",
+    "五角大楼",
+    "自主武器",
+    "AI治理",
+    "技术伦理",
+    "AI安全",
+    "国防部"
+  ],
+  "keywords": [
+    "AI 伦理",
+    "军事 AI 应用",
+    "Anthropic Pentagon 谈判",
+    "Claude AI 军方",
+    "自主武器系统",
+    "AI 治理政策",
+    "科技公司伦理",
+    "AI 安全法规",
+    "Dario Amodei",
+    "Emil Michael",
+    "AI 武器化",
+    "AI 监控伦理"
+  ],
+  "seo": {
+    "metaTitle": "AI 与军方博弈：Anthropic 3800 亿估值背后的伦理抉择 | AI 内容工坊",
+    "metaDescription": "深入分析 Anthropic 与五角大楼的 AI 军事应用谈判。当政府要求'任意合法使用'AI 技术，科技公司如何坚守伦理红线？自主武器与大规模监控的边界在哪里？",
+    "ogTitle": "AI 与军方：一场价值 3800 亿美元的伦理博弈",
+    "ogDescription": "当 Anthropic 拒绝五角大楼的'任意合法使用'要求时，它捍卫的不仅是公司利益，更是 AI 时代的伦理底线。",
+    "ogImage": "/images/ai-military-ethics-og.png",
+    "canonicalUrl": "https://blog.example.com/articles/ai-military-ethics-2026",
+    "structuredData": {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "AI 与军方：一场价值 3800 亿美元的伦理博弈",
+      "description": "深入分析 Anthropic 与五角大楼的 AI 军事应用谈判，探讨科技公司如何坚守伦理红线。",
+      "author": {
+        "@type": "Organization",
+        "name": "AI 内容工坊"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "AI 内容工坊"
+      },
+      "datePublished": "2026-03-01T22:00:00+00:00",
+      "dateModified": "2026-03-01T22:00:00+00:00",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://blog.example.com/articles/ai-military-ethics-2026"
+      },
+      "articleSection": "Technology",
+      "wordCount": 1680,
+      "inLanguage": "zh-CN"
+    }
+  },
+  "readingTime": "8 分钟",
+  "wordCount": 1680,
+  "difficulty": "intermediate",
+  "targetAudience": [
+    "AI 从业者",
+    "科技政策研究者",
+    "企业决策者",
+    "对 AI 伦理感兴趣的公众"
+  ],
+  "relatedArticles": [
+    {
+      "title": "AI 安全：从实验室到战场",
+      "url": "/articles/ai-safety-lab-to-battlefield"
+    },
+    {
+      "title": "2026 AI 行业十大趋势预测",
+      "url": "/articles/ai-trends-2026"
+    },
+    {
+      "title": "Claude vs GPT：企业级 AI 选型指南",
+      "url": "/articles/claude-gpt-enterprise-guide"
+    }
+  ],
+  "socialMedia": {
+    "twitter": {
+      "text": "3800亿美元估值的AI公司，为何拒绝五角大楼的'任意合法使用'要求？Anthropic坚守的红线，关乎每个人的未来 🔗 #AI伦理 #Anthropic",
+      "hashtags": ["AI伦理", "Anthropic", "AI安全", "军事AI"]
+    },
+    "linkedin": {
+      "text": "当AI技术可以决定生死时，谁来划定红线？Anthropic与五角大楼的谈判揭示了AI军事应用的核心困境。"
+    }
+  }
+}
